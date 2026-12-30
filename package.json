@@ -1,0 +1,20 @@
+{
+  "name": "gemini-cloud-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Workers + D1 + Passcode Auth starter for deploying Gemini web apps.",
+  "scripts": {
+    "doctor": "node scripts/doctor.mjs",
+    "setup:d1": "node scripts/setup-d1.mjs",
+    "install-skill": "node scripts/install-skill.mjs",
+    "set-pin": "node scripts/set-pin.mjs",
+    "db:migrate:local": "wrangler d1 migrations apply gemini-apps-db --local -c wrangler.db.jsonc",
+    "db:migrate:remote": "wrangler d1 migrations apply gemini-apps-db --remote -y -c wrangler.db.jsonc"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "playwright": "^1.50.0",
+    "wrangler": "^4.0.0"
+  }
+}
